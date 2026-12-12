@@ -24,7 +24,7 @@
         "source": "git-subdir",
         "url": "https://github.com/pablopoo/gstack-generic.git",
         "path": "./plugins/gstack-power-team",
-        "sha": "a378aacaaa8d6d14906abe728ff9bda8b7064df5"
+        "sha": "b08428c4456ce79a3c0de80902a0125d0b761dda"
       },
       "policy": {
         "installation": "AVAILABLE",

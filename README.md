@@ -10,7 +10,7 @@ silently follow development branches.
 | Plugin | Version | Source package | Pinned commit |
 |---|---|---|---|
 | Universal Lever | 0.1.2 | [pablopoo/universal-lever](https://github.com/pablopoo/universal-lever/tree/b515be00ad5ff63d9526b0da33529096a1586dcc/plugins/universal-lever) | [`b515be0`](https://github.com/pablopoo/universal-lever/commit/b515be00ad5ff63d9526b0da33529096a1586dcc) |
-| GStack Power Team | 1.4.0 | [pablopoo/gstack-generic](https://github.com/pablopoo/gstack-generic/tree/a378aacaaa8d6d14906abe728ff9bda8b7064df5/plugins/gstack-power-team) | [`a378aac`](https://github.com/pablopoo/gstack-generic/commit/a378aacaaa8d6d14906abe728ff9bda8b7064df5) |
+| GStack Power Team | 1.5.0 | [pablopoo/gstack-generic](https://github.com/pablopoo/gstack-generic/tree/b08428c4456ce79a3c0de80902a0125d0b761dda/plugins/gstack-power-team) | [`b08428c`](https://github.com/pablopoo/gstack-generic/commit/b08428c4456ce79a3c0de80902a0125d0b761dda) |
 
 Universal Lever provides one coordinator skill for measurement, experiments,
 delivery and review. GStack Power Team provides curated product and engineering
